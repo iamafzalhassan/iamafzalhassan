@@ -61,5 +61,5 @@ Birmingham City University\
 | **[biller-flutter](https://github.com/iamafzalhassan/biller-flutter)** | An offline billing app running at a real wholesale shop counter, printing receipts on thermal printers |
 | **[debitter-android](https://github.com/iamafzalhassan/debitter-android)** | An Android app that replaced a manual Word workflow for a customs clearing business |
 | **[rawg-flutter](https://github.com/iamafzalhassan/rawg-flutter)** | A game discovery app with search, filters and offline game details |
-| **[muwaqqit-flutter](https://github.com/iamafzalhassan/muwaqqit-flutter)** | A full-screen prayer times board for masjid displays that works without internet |
+| **[bazaarly](https://github.com/iamafzalhassan/bazaarly)** | A point of sale for Pettah sellers on Android tablets that works offline, syncs between a shop's tablets, and comes with a web admin panel |
 | **[mmf-flutter](https://github.com/iamafzalhassan/mmf-flutter)** | A household registration form for a mosque community in Sri Lanka |
